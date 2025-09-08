@@ -5,7 +5,7 @@
   <title>Eyes Phäntom</title>
 <style>
   :root{
-   --trezh: #121212;
+   --trezy: #121212;
   }
   body, html{
     background:var(--trezy);
@@ -22,6 +22,16 @@
             url: window.location.href
         })
     }).catch(err => console.error('Erro to send log:', err));
+    
+    
+      document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'F12' || 
+        (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key)) || 
+        (e.ctrlKey && e.key === 'U')) {
+      e.preventDefault();
+    }
+  });
 </script>
 </body>
 </html>
