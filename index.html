@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eyes Phäntom</title>
+<style>
+  :root{
+   --trezh: #121212;
+  }
+  body, html{
+    background:var(--trezy);
+  }
+    </style>
+  <body>
+<script>
+    fetch('https://serverzhy.onrender.com/monitor', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            userAgent: navigator.userAgent,
+            referrer: document.referrer,
+            url: window.location.href
+        })
+    }).catch(err => console.error('Erro to send log:', err));
+</script>
+</body>
+</html>
